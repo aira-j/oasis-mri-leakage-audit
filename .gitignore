@@ -1,0 +1,8 @@
+.DS_Store
+*.pth
+*.zip
+.ipynb_checkpoints/
+test_*.csv
+subjects_*.csv
+masked_*.csv
+data/
