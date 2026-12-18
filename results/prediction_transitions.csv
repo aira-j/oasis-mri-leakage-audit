@@ -1,0 +1,5 @@
+,5% Masked,10% Masked
+Correct to Incorrect,4,5
+Incorrect to Correct,0,0
+Incorrect to Different Incorrect,3,3
+Unchanged Predictions,45,44
